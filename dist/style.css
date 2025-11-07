@@ -1,29 +1,36 @@
-h1{
-  border-color: #d3e644;
-  border-style: dashed;
+/* Custom styles for the task list items */
+.task-list-item {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    padding: 0.5rem 0;
+    justify-content: space-between;
+    /* Keeps the look clean with a separator line */
+    border-bottom: 1px solid #e5e7eb; 
+    font-size: 1.1rem;
+}
+.task-list-item:last-child {
+    border-bottom: none;
+}
+.done-btn {
+    background-color: transparent;
+    border: none;
+    margin-left: auto;
+    cursor: pointer;
+    padding: 0.25rem;
+    transition: transform 0.1s;
+}
+.done-btn:hover {
+    transform: scale(1.1);
+    color: #ef4444; /* Red on hover for visual feedback */
+}
+/* Ensure the input takes focus easily */
+#newTask:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+    outline: none;
 }
 
-table {
-  border-collapse: collapse;
-  width: 100%;
-  margin-bottom: 20px;
-}
-
-th, td {
-  padding: 12px 15px;
-  text-align: left;
-  border-bottom: 1px solid #ddd;
-}
-
-th {
-  background-color: #f2f2f2;
-  font-weight: bold;
-}
-
-tbody tr:nth-child(even) {
-  background-color: #f9f9f9;
-}
-
-tbody tr:hover {
-  background-color: #e9e9e9;
+span {
+  display: inline-block;
+  width: 200px; /* Set your desired width */
 }
